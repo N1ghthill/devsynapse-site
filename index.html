@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DevSynapse AI | Copiloto DeepSeek local</title>
+    <meta
+      name="description"
+      content="Use a potência do DeepSeek no seu terminal, com controle local, revisão de comandos e visibilidade de custos."
+    >
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="DevSynapse AI">
+        <img src="assets/favicon.png" alt="">
+        <span>DevSynapse AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#fluxo">Fluxo</a>
+        <a href="#faq">FAQ</a>
+        <a href="#downloads">Download</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="assets/app-dashboard.png" alt="">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">DeepSeek no seu terminal, com controle local</p>
+          <h1 id="hero-title">Seu Copiloto DeepSeek, Rápido, Local e Sob Seu Controle.</h1>
+          <p class="hero-subtitle">
+            Assistente de desenvolvimento open source que entende seu projeto, executa
+            comandos com segurança, aprende com o contexto e mostra exatamente o custo dos
+            tokens.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button primary"
+              href="https://github.com/N1ghthill/devsynapse-ai/releases/download/v0.5.2/DevSynapse_AI_0.5.2_x64-setup.exe"
+            >
+              Baixar para Windows
+            </a>
+            <a class="button secondary" href="#diferenciais">Ver Diferenciais</a>
+          </div>
+          <div class="install-strip">
+            <span>$</span>
+            <code>bash scripts/install.sh</code>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip">
+        <h2 class="sr-only" id="proof-title">Resumo de confiança</h2>
+        <div>
+          <strong>Local-first</strong>
+          <span>Roda na sua máquina</span>
+        </div>
+        <div>
+          <strong>Sua API key</strong>
+          <span>Sem conta SaaS extra</span>
+        </div>
+        <div>
+          <strong>Open source</strong>
+          <span>Código e releases públicos</span>
+        </div>
+        <div>
+          <strong>Revisão explícita</strong>
+          <span>Comandos antes da execução</span>
+        </div>
+      </section>
+
+      <section class="problem-solution section">
+        <div class="section-copy">
+          <p class="eyebrow">A camada que faltava</p>
+          <h2>Use a potência do DeepSeek sem abrir mão de segurança, contexto e custo previsível.</h2>
+        </div>
+        <div class="statement-grid">
+          <article>
+            <span class="tag">Problema</span>
+            <p>
+              Modelos de IA poderosos não entregam, sozinhos, um ambiente de agente de
+              codificação dedicado, auditável e com controle de gastos.
+            </p>
+          </article>
+          <article>
+            <span class="tag">Solução</span>
+            <p>
+              O DevSynapse AI roda localmente, usa sua própria chave DeepSeek e fornece chat,
+              seletor de projetos, painel de uso e revisão de comandos antes da execução.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section features" id="diferenciais" aria-labelledby="features-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 id="features-title">Controle real para desenvolvimento assistido por IA.</h2>
+          <p>
+            Construído para quem quer o poder do DeepSeek sem ficar preso a um SaaS, com
+            memória de projeto, confirmação explícita e telemetria de custos em um painel local.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="icon" aria-hidden="true">⌘</div>
+            <h3>Ciente do Seu Projeto</h3>
+            <p>
+              Conecte o DevSynapse a um repositório e faça perguntas como "analise este
+              repositório". Ele entende o contexto antes de agir.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="icon" aria-hidden="true">✓</div>
+            <h3>Comandos Sempre Revisados</h3>
+            <p>
+              Veja comando proposto, risco, diretório de trabalho e efeito esperado antes de
+              confirmar qualquer execução. Nada de surpresas.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="icon" aria-hidden="true">$</div>
+            <h3>Custos da API Transparentes</h3>
+            <p>
+              Acompanhe tokens, custo estimado e alertas de orçamento diário ou mensal. Use
+              sua própria chave, sem contas extras.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="workflow section" id="fluxo" aria-labelledby="workflow-title">
+        <div class="workflow-media">
+          <img src="assets/app-costs.png" alt="Painel do DevSynapse AI com métricas de uso e custos">
+        </div>
+        <div class="workflow-copy">
+          <p class="eyebrow">Core loop</p>
+          <h2 id="workflow-title">Como funciona em 6 passos simples.</h2>
+          <ol class="steps">
+            <li><span>01</span>Selecionar o projeto local que será analisado.</li>
+            <li><span>02</span>Perguntar no chat o que precisa investigar ou alterar.</li>
+            <li><span>03</span>Revisar plano, comando, risco e diretório de trabalho.</li>
+            <li><span>04</span>Confirmar somente as ações que fazem sentido.</li>
+            <li><span>05</span>Analisar resultado, saída de terminal e próximos passos.</li>
+            <li><span>06</span>Rastrear tokens, estimativas e alertas de custo.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section use-cases" aria-labelledby="use-cases-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Casos de uso</p>
+          <h2 id="use-cases-title">Feito para quem leva desenvolvimento a sério.</h2>
+        </div>
+        <div class="use-case-grid">
+          <article>
+            <h3>Devs sem surpresa na conta</h3>
+            <p>Trabalhe com IA sabendo quanto cada conversa custa e quando o orçamento está perto do limite.</p>
+          </article>
+          <article>
+            <h3>Freelancers com vários clientes</h3>
+            <p>Separe projetos, acompanhe consumo e projete custos antes de aceitar escopos longos.</p>
+          </article>
+          <article>
+            <h3>Mantenedores open source</h3>
+            <p>Use automação local com revisão explícita de comandos e histórico auditável das decisões.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section fit" aria-labelledby="fit-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Fit transparente</p>
+          <h2 id="fit-title">Bom para uso local sério. Ruim para promessas mágicas.</h2>
+          <p>
+            O DevSynapse AI segue a mesma filosofia Ruas.dev: software claro sobre onde entrega
+            valor, onde exige supervisão e onde ainda não pretende competir.
+          </p>
+        </div>
+        <div class="fit-grid">
+          <article class="fit-card">
+            <span class="tag">Bom fit se você quer</span>
+            <ul>
+              <li>Usar DeepSeek com sua própria chave e orçamento visível.</li>
+              <li>Trabalhar em repositórios locais sem enviar tudo para um SaaS.</li>
+              <li>Revisar comandos antes de qualquer alteração no sistema.</li>
+              <li>Ter painel local para chat, projetos, memória e custos.</li>
+            </ul>
+          </article>
+          <article class="fit-card caution">
+            <span class="tag">Talvez não seja se você precisa</span>
+            <ul>
+              <li>Uma plataforma hospedada pronta para equipes grandes.</li>
+              <li>Execução automática sem revisão humana.</li>
+              <li>Sandbox corporativo formal com isolamento de kernel.</li>
+              <li>Garantia de resultado comercial ou substituição de revisão técnica.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section screenshots" id="screenshots" aria-labelledby="screenshots-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Produto em uso</p>
+          <h2 id="screenshots-title">Screenshots que mostram o controle no dia a dia.</h2>
+          <p>
+            O foco é operação real: conversar com contexto, revisar ações, acompanhar custos e
+            manter o ambiente local previsível.
+          </p>
+        </div>
+        <div class="screenshot-grid">
+          <article class="screenshot-card wide">
+            <img src="assets/app-chat.png" alt="Chat do DevSynapse AI analisando um projeto local">
+            <div>
+              <span>01</span>
+              <h3>Chat com contexto do projeto</h3>
+              <p>Faça perguntas sobre o repositório e receba análise com próximos passos claros.</p>
+            </div>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/app-dashboard.png" alt="Dashboard do DevSynapse AI">
+            <div>
+              <span>02</span>
+              <h3>Painel local</h3>
+              <p>Centralize projeto, conversas, status e visão operacional em uma interface web local.</p>
+            </div>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/app-costs.png" alt="Painel de custos do DevSynapse AI">
+            <div>
+              <span>03</span>
+              <h3>Custos rastreados</h3>
+              <p>Acompanhe uso de tokens e estimativas para decidir com previsibilidade.</p>
+            </div>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/app-settings.png" alt="Tela de configuração do DevSynapse AI">
+            <div>
+              <span>04</span>
+              <h3>Setup e preferências</h3>
+              <p>Configure chave, workspace e parâmetros locais sem depender de painel externo.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 id="faq-title">Antes de instalar.</h2>
+        </div>
+        <div class="faq-grid">
+          <article>
+            <h3>O DevSynapse AI é um SaaS?</h3>
+            <p>Não. Ele roda localmente e usa sua própria chave da API DeepSeek.</p>
+          </article>
+          <article>
+            <h3>Ele executa comandos sozinho?</h3>
+            <p>O fluxo foi desenhado para revisão: você vê comando, risco e contexto antes de confirmar.</p>
+          </article>
+          <article>
+            <h3>Como os custos aparecem?</h3>
+            <p>O painel registra uso de tokens, custo estimado e alertas de orçamento diário ou mensal.</p>
+          </article>
+          <article>
+            <h3>Quais sistemas são o alvo inicial?</h3>
+            <p>A instalação rápida é voltada a Debian/Ubuntu. O app desktop usa Tauri.</p>
+          </article>
+          <article>
+            <h3>Quem desenvolve?</h3>
+            <p>
+              Irving Ruas, pela Ruas.dev, com foco em software local-first, automação e operação
+              com governança.
+            </p>
+          </article>
+          <article>
+            <h3>Onde reportar problemas?</h3>
+            <p>
+              Use o GitHub para issues públicas e o contato da Ruas.dev para assuntos sensíveis ou
+              parcerias.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section downloads" id="downloads" aria-labelledby="downloads-title">
+        <div class="section-copy centered">
+          <p class="eyebrow">Download estável v0.5.2</p>
+          <h2 id="downloads-title">Instale sem depender de terminal.</h2>
+          <p>
+            Para usuários finais, prefira os pacotes desktop. O comando de instalação continua
+            disponível para quem usa Debian/Ubuntu pelo terminal.
+          </p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card featured">
+            <span class="tag">Recomendado para usuários leigos</span>
+            <h3>Windows 10/11 x64</h3>
+            <p>Instalador Tauri validado em GitHub Actions. Baixe, execute e conclua o setup guiado dentro do app.</p>
+            <div class="download-actions">
+              <a
+                class="button primary"
+                href="https://github.com/N1ghthill/devsynapse-ai/releases/download/v0.5.2/DevSynapse_AI_0.5.2_x64-setup.exe"
+              >
+                Baixar Setup.exe
+              </a>
+              <a
+                class="button secondary"
+                href="https://github.com/N1ghthill/devsynapse-ai/releases/download/v0.5.2/DevSynapse_AI_0.5.2_x64_en-US.msi"
+              >
+                Baixar MSI
+              </a>
+            </div>
+          </article>
+          <article class="download-card">
+            <span class="tag">Debian/Ubuntu</span>
+            <h3>Linux x86_64 .deb</h3>
+            <p>Pacote desktop para distros Debian/Ubuntu e derivadas compatíveis.</p>
+            <a
+              class="button secondary"
+              href="https://github.com/N1ghthill/devsynapse-ai/releases/download/v0.5.2/DevSynapse_AI_0.5.2_amd64.deb"
+            >
+              Baixar .deb
+            </a>
+          </article>
+          <article class="download-card">
+            <span class="tag">RPM-based</span>
+            <h3>Linux x86_64 .rpm</h3>
+            <p>Pacote desktop para Fedora, openSUSE e distribuições compatíveis com RPM.</p>
+            <a
+              class="button secondary"
+              href="https://github.com/N1ghthill/devsynapse-ai/releases/download/v0.5.2/DevSynapse_AI-0.5.2-1.x86_64.rpm"
+            >
+              Baixar .rpm
+            </a>
+          </article>
+          <article class="download-card muted-card">
+            <span class="tag">Em breve</span>
+            <h3>macOS</h3>
+            <p>Build configurado, mas ainda não publicado como download recomendado até validação em macOS.</p>
+            <a class="button secondary" href="https://github.com/N1ghthill/devsynapse-ai/releases/latest">
+              Ver releases
+            </a>
+          </article>
+        </div>
+        <div class="release-note">
+          <span>Checksums e assinaturas estão disponíveis na release oficial.</span>
+          <a href="https://github.com/N1ghthill/devsynapse-ai/releases/tag/v0.5.2">Abrir release v0.5.2</a>
+        </div>
+      </section>
+
+      <section class="final-cta" id="instalar" aria-labelledby="install-title">
+        <div>
+          <p class="eyebrow">Terminal opcional</p>
+          <h2 id="install-title">Prefere instalar por linha de comando?</h2>
+          <p>O caminho por terminal segue disponível para Debian/Ubuntu. Sua chave de API, suas regras.</p>
+        </div>
+        <div class="command-panel">
+          <code>bash scripts/install.sh</code>
+          <p>Execute no repositório do DevSynapse AI para iniciar a instalação local.</p>
+        </div>
+      </section>
+
+      <section class="author-band" aria-label="Identidade Ruas.dev">
+        <div>
+          <p class="eyebrow">Identidade e desenvolvimento</p>
+          <h2>Construído por Irving Ruas, da Ruas.dev.</h2>
+          <p>
+            A Ruas.dev cria software para operação séria: arquitetura clara, automação com
+            governança, métricas para decidir e produtos locais que não escondem seus limites.
+          </p>
+        </div>
+        <div class="author-links">
+          <a class="button secondary" href="https://ruas.dev.br/">Conhecer Ruas.dev</a>
+          <a class="button secondary" href="https://github.com/N1ghthill/devsynapse-ai">Ver GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>DevSynapse AI</strong>
+        <span>Local-first DeepSeek coding agent.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://ruas.dev.br/">Ruas.dev</a>
+        <a href="https://github.com/N1ghthill/devsynapse-ai">GitHub</a>
+        <a href="https://github.com/N1ghthill/devsynapse-ai/issues">Issues</a>
+      </div>
+    </footer>
+  </body>
+</html>
