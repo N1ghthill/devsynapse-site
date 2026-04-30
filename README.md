@@ -5,6 +5,10 @@ projeto principal:
 
 https://github.com/N1ghthill/devsynapse-ai
 
+Os links diretos de download devem acompanhar a release estável publicada no
+GitHub. A versão atual exposta na landing é `v0.6.2`, com downloads para
+Windows x64 e Linux x86_64 (`.deb` e `.rpm`). macOS não é distribuído.
+
 ## Estrutura
 
 - `index.html`: conteúdo e estrutura da landing page.
