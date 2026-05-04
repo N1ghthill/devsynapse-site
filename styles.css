@@ -75,9 +75,10 @@ img {
 }
 
 .brand img {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
+  width: 58px;
+  height: auto;
+  border-radius: 0;
+  object-fit: contain;
 }
 
 .nav-links {
@@ -685,8 +686,8 @@ code {
   }
 
   .brand img {
-    width: 30px;
-    height: 30px;
+    width: 48px;
+    height: auto;
   }
 
   .hero {
