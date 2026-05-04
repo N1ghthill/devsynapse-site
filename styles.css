@@ -59,7 +59,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px clamp(20px, 5vw, 72px);
+  padding: 14px clamp(20px, 5vw, 72px);
   background: rgba(11, 15, 23, 0.78);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(18px);
@@ -68,14 +68,14 @@ img {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   font-size: 0.95rem;
   font-weight: 800;
   white-space: nowrap;
 }
 
 .brand img {
-  width: 58px;
+  width: 44px;
   height: auto;
   border-radius: 0;
   object-fit: contain;
@@ -95,11 +95,11 @@ img {
 
 .hero {
   position: relative;
-  min-height: 92vh;
+  min-height: 88vh;
   display: grid;
   align-items: center;
   overflow: hidden;
-  padding: 118px clamp(20px, 7vw, 92px) 72px;
+  padding: 120px clamp(20px, 7vw, 92px) 68px;
 }
 
 .hero-bg {
@@ -123,7 +123,7 @@ img {
 .hero-content {
   position: relative;
   z-index: 1;
-  width: min(760px, 100%);
+  width: min(1120px, 100%);
 }
 
 .eyebrow {
@@ -144,13 +144,17 @@ p {
 
 h1 {
   margin-bottom: 22px;
-  font-size: clamp(2.7rem, 5.8vw, 5.8rem);
-  line-height: 0.96;
+  font-size: clamp(3rem, 4.1vw, 4rem);
+  line-height: 1.02;
   letter-spacing: 0;
-  max-width: 980px;
+  max-width: 1120px;
 }
 
-h1::first-line {
+h1 span {
+  display: block;
+}
+
+h1 span:first-child {
   color: var(--cyan);
 }
 
@@ -686,7 +690,7 @@ code {
   }
 
   .brand img {
-    width: 48px;
+    width: 42px;
     height: auto;
   }
 
@@ -695,7 +699,7 @@ code {
   }
 
   h1 {
-    font-size: 2.65rem;
+    font-size: 2.45rem;
   }
 
   .hero-actions {
